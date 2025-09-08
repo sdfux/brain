@@ -1,0 +1,1 @@
+ALTER TABLE reglas ADD COLUMN dataset VARCHAR(255);

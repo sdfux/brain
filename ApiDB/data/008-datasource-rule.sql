@@ -1,0 +1,1 @@
+ALTER TABLE reglas  ADD COLUMN datasource VARCHAR(255);

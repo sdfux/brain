@@ -1,0 +1,6 @@
+fastapi==0.*
+uvicorn[standard]==0.*
+python-decouple==3.*
+mysql-connector-python==8.*
+twilio==8.*
+google-cloud-bigquery==3.*

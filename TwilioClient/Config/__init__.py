@@ -1,0 +1,7 @@
+from decouple import config
+
+ACCOUNT_SID = config('TWILIO_ACCOUNT_SID')
+ACCOUNT_TOKEN = config('TWILIO_ACCOUNT_TOKEN')
+API_URL = config('API_URL')
+HTTP_CALLBACK=config('HTTP_CALLBACK')
+CONTENT_SID = config('CONTENT_SID')

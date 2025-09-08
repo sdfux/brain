@@ -1,0 +1,4 @@
+.git
+.gitignore
+deploy.sh
+!include:.gitignore

@@ -1,0 +1,4 @@
+google-cloud-pubsub==2.*
+functions-framework==3.*
+python-decouple==3.*
+mysql-connector-python==8.*

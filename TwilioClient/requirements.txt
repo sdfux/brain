@@ -1,0 +1,6 @@
+python-decouple==3.*
+twilio==8.*
+functions-framework==3.*
+google-cloud-pubsub==2.*
+bs4==0.*
+redis==5.0.*

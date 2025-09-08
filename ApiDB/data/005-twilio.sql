@@ -1,0 +1,1 @@
+ALTER TABLE alertas ADD COLUMN twilio_sid VARCHAR(255) UNIQUE;
